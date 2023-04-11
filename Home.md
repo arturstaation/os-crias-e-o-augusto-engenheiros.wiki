@@ -1,1 +1,4 @@
-Welcome to the os-crias-e-o-augusto-engenheiros wiki!
+Artur Valladares - 32129221
+Augusto Esteves Carrera - 32114842
+Gabriel Marques -
+Gabriel Kury - 
